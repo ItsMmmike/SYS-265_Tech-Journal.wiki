@@ -7,12 +7,21 @@ In this lab we set up our basic network environment in vSphere to be used for cl
 
 ### Basic Overview of Network Config
 
+![image](https://github.com/ItsMmmike/SYS-265_Tech-Journal/assets/113321364/c738dd4e-f9ad-4a5b-babf-ff484ed34036)
+
+> Figure 1: Diagram of the class virtual network environment that I will be working on this semester. 
+
+During this semester, I will be configuring systems within the Student - `10.0.17.0/24` network. Additionally, a `SYS-265 WAN IP` was given to me by the instructor which will provide internet access into my student network via my `fw01` pfSense firewall/router.
+
+
 Hostname | IP Address
 -- | --
 fw01-michael | 10.0.5.2/24
 ad01-michael | 10.0.5.5
 mgmt01-michael | 10.0.5.10
 wks01-michael | 10.0.5.100
+
+> Figure 2: Table of the Hostnames and IP Addresses of the systems on my initial network environment.
 
 
 ### How to Configure AD on a Windows Core Server
@@ -34,13 +43,14 @@ Link for More Info:
 
 ## Useful Tech Terms
 
-### What is Docker and what are Containers used for?
-Based on my brief search, I found that [Docker](https://docs.docker.com/get-started/overview/) is a containerization platform that enables users to run applications on "containers". Docker is lightweight, fast, and easily scalable which makes it easy to test and develop applications to work in many different environments.
+### What is the Safe Mode Administrator Password?
+* 
+
+### What is Docker?
+* Based on my brief search, I found that [Docker](https://docs.docker.com/get-started/overview/) is a containerization platform that enables users to run applications on "containers". Docker is lightweight, fast, and easily scalable which makes it easy to test and develop applications to work in many different environments.
 
 ### What is a High Availability Server?
-
-
-###
+* A [High Availability Server]()
 
 ***
 
