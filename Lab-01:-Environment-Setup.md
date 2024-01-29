@@ -46,10 +46,10 @@ Link for More Info:
 ## Useful Tech Terms
 
 ### What is the Safe Mode Administrator Password?
-* 
+* To my understanding, the [Safe Mode Administrator Password](https://www.techtarget.com/searchwindowsserver/definition/Directory-Services-Restore-Mode-DSRM) is related to Windows Directory Services Restore Mode (DSRM) such that it is used to log in as the administrator when attempting to repair/recover/restore a Domain Controller's AD database. The DSRM password (Safe Mode Admin Password) is typically configured during the initial setup phase of a new Domain Controller. Following this, an admin could boot into DSRM and log in as the "administrator" account using the Safe Mode Admin Password in order to troubleshoot the any issues further.
 
 ### What is Docker?
-* Based on my brief search, I found that [Docker](https://docs.docker.com/get-started/overview/) is a containerization platform that enables users to run applications on "containers". Docker is lightweight, fast, and easily scalable which makes it easy to test and develop applications to work in many different environments.
+* Based on my brief search, I found that [Docker](https://docs.docker.com/get-started/overview/) is a containerization platform that enables users to package and run applications in an isolated environment known as a "container". Docker is lightweight, fast, and scalable which makes it easy to test and develop applications to work in many different environments. An important distinction to make is that Docker/Containerization is not the same as virtualization (Hypervisors allow VMs to run on any hardware, whereas Docker enables users to run applications on any OS).
 
 ### What is a High Availability Server?
 * A [High Availability Server]()
