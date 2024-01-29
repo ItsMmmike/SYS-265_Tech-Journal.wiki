@@ -51,8 +51,8 @@ Link for More Info:
 ### What is Docker?
 * Based on my brief search, I found that [Docker](https://docs.docker.com/get-started/overview/) is a containerization platform that enables users to package and run applications in an isolated environment known as a "container". Docker is lightweight, fast, and scalable which makes it easy to test and develop applications to work in many different environments. An important distinction to make is that Docker/Containerization is not the same as virtualization (Hypervisors allow VMs to run on any hardware, whereas Docker enables users to run applications on any OS).
 
-### What is a High Availability Server?
-* A [High Availability Server]()
+### What is a High Availability?
+* [High Availability](https://www.techtarget.com/searchdatacenter/definition/high-availability) (HA) is a term that refers to a standard for IT systems that are able to continuously and reliably operate without failing for a given period of time (typically required to have an 99.999% uptime/availability. HA Systems are most used in industries where these systems are critically important and must remains operational for a prolonged period of time. In order to achieve this level or reliability, HA systems are most often designed with backups and redundancy in mind in order to ensure that services remain fully functioning and available.
 
 ***
 
