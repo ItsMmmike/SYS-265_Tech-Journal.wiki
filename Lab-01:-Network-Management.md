@@ -5,7 +5,18 @@ In this lab we configure SNMP services onto our fw01, web01, and ad01 VMs in ord
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### How to configure a SNMP Client (Nmon01)
+
+
+### Configuring SNMP Service on PfSense Firewall/Router (Fw01)
+
+
+### Installing and Configuring SNMP Server using SNMPD on CentOS 7 (Web01)
+
+
+### Installing and Configuring the SNMP Service on Windows Server 2019 (AD01)
+
+
 
 ***
 
