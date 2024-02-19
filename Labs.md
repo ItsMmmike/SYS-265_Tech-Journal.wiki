@@ -1,6 +1,7 @@
 ## SYS-255: Labs
 * [Lab 00: Environment Setup](https://github.com/ItsMmmike/SYS-265_Tech-Journal/wiki/Lab-00:-Environment-Setup)
 * [[Lab 01: Network Management]]
+* [[Lab 02: Docker Lab]]
 
 ***
 
