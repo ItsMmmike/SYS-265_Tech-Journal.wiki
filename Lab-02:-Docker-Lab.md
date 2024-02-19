@@ -5,7 +5,15 @@ In this lab, we configure docker on our Ubuntu Docker01 VM in order to learn mor
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### How to configure Netplan Networking on Ubuntu
+
+### How to add a new Priv User in Ubuntu
+
+### How to Install Docker
+
+### How to Install Docker Compose
+
+### Useful Docker Commands
 
 ***
 
