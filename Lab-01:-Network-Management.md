@@ -5,8 +5,13 @@ In this lab we configure SNMP services onto our fw01, web01, and ad01 VMs in ord
 
 ## Useful Commands/Instructions
 
-### How to configure a SNMP Client (Nmon01)
+### How to configure and test a SNMP Client (Nmon01)
+On a CentOS 7 VM (Nmon01) you can install an SNMP Client using the following command:
+* `sudo yum install net-snmp-utils`
 
+Following this, you can test the SNMP Client by running the command:
+* `snmpwalk -Os -c <Community_String_Here> -v2c <Target-System_Hostname> system
+> This command is used to display some SNMP values/information from the target system
 
 ### Configuring SNMP Service on PfSense Firewall/Router (Fw01)
 
