@@ -5,7 +5,12 @@ In this lab, we use Git/Github in order to learn how to implement Version Contro
 
 ## Useful Commands/Instructions
 
-### (Commands/Instructions here)
+### How to generate a new SSH RSA keypair in Linux
+* Following this, run the command `ssh-keygen -t rsa -C "example-email@email.com"`. This will create a new SSH Private/Public Key pair and should be stored in `~/.ssh/` by default.
+
+### How to Access GitHub via Linux Terminal (SSH Keys)
+* On Docker 01 (or client Linux machine), run `yum/apt install git` to install the git application/cmd tools
+ 
 
 ***
 
