@@ -3,6 +3,7 @@
 * [[Lab 01: Network Management]]
 * [[Lab 02: Docker Lab]]
 * [[Lab 03: Git & Linux SSH Script]]
+* [[Lab 04: Automation and Ansible]]
 
 ***
 
