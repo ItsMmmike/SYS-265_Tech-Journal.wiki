@@ -4,6 +4,7 @@
 * [[Lab 02: Docker Lab]]
 * [[Lab 03: Git & Linux SSH Script]]
 * [[Lab 04: Automation and Ansible]]
+* [[Lab 05: AD - GPO]]
 
 ***
 
