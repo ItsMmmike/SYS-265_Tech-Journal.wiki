@@ -14,10 +14,17 @@ The following PowerShell command will locate and display the Name and Distinguis
 ### PowerShell Command to Create a New OU within an AD Domain
 The following PowerShell command will create a new OU within the specified AD Domain
 
-* `New-ADOrganizationalUnit -Name "<NewOU-Name>" -Path "<DC-Distinguished-Name - Ex:"DC=domain,DC=local">"`
+* `New-ADOrganizationalUnit -Name "<NewOU-Name>" -Path "<DC-Distinguished-Name> - Ex:"DC=domain,DC=local">"`
 
 ### Using PowerShell to Move AD Objects to Specified OU
-* `Move-ADObject -Identity "AD-Object-Distinguished-Name" -TargetPath "OU-Distinguished-Name"`
+* `Move-ADObject -Identity "<AD-Object-Distinguished-Name>" -TargetPath "<OU-Distinguished-Name>"`
+
+### Using PowerShell to Remove a Specified OU from the AD Domain
+In order to remove an OU from our AD Domain, we must ensure that the specified OU has "Accidental Deletion" disabled before proceeding to actually deleting the OU.
+* `Set-ADOrganizationalUnit -Identity "<AD-Object-Distinguished-Name>" -ProtectedFromAccidentalDeletion $false`
+
+From here we can use the following command to delete the selected OU from our AD Domain:
+* `Remove-ADOrganizationalUnit -Name "<AD-Object-Distinguished-Name>"` --> Then Press "Y" to confirm
 
 
 
