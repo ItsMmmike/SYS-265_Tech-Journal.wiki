@@ -1,4 +1,5 @@
 ## Summary
+In this lab we research how to manage AD Users and Computers using PowerShell as well as configuring a GPO to Install Software using a Network Share. 
 
 ***
 
@@ -26,6 +27,7 @@ In order to remove an OU from our AD Domain, we must ensure that the specified O
 From here we can use the following command to delete the selected OU from our AD Domain:
 * `Remove-ADOrganizationalUnit -Name "<AD-Object-Distinguished-Name>"` --> Then Press "Y" to confirm
 
+> Additional information on using PowerShell to manage your AD Environment can be found here --> [Active Directory PS Module Docs](https://learn.microsoft.com/en-us/powershell/module/activedirectory/?view=windowsserver2022-ps)
 
 
 
