@@ -1,5 +1,5 @@
 ## Summary
-In this lab we research how to manage AD Users and Computers using PowerShell as well as configuring a GPO to Install Software using a Network Share. 
+In this lab we research how to manage AD Users and Computers using PowerShell as well as learn how to configure a GPO to Install Software on an AD Domain using a Network Share.
 
 ***
 
