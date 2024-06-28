@@ -27,7 +27,7 @@ wks01-michael | 10.0.5.100
 ### How to Configure AD on a Windows Core Server
 Before installing the AD role onto AD01, we first must complete the basic config for Server Core via `sconfig` (Ex. User Account, Hostname, Networking, Date/Time, etc.). After the initial setup, we can then run the following commands in PowerShell to install the AD Role:
 * `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
-* `Install-ADDSForest -DomainName <Domain_Name_Here>` >> (**Be sure to enter a password for the "SafeModeAdministrator")
+* `Install-ADDSForest -DomainName <Domain_Name_Here.local>` >> (**Be sure to enter a password for the "SafeModeAdministrator")
 
 ### How to Print your AD DNS Server Address and DNS Records
 
